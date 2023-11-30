@@ -20,6 +20,6 @@
 
 ## [📅 Progress Log ](https://github.com/JarnoVoogd/frontEndApplications/wiki#-logboek)
 
-- ### [Week 1]()
+- ### [Week 1](https://github.com/JarnoVoogd/frontEndApplications/wiki/Week1)
 
-- ### [Week 2]()
+- ### [Week 2](https://github.com/JarnoVoogd/frontEndApplications/wiki/Week2)

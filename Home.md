@@ -199,7 +199,7 @@ In the end I chose to use Svelte, I liked how it did so much for me and how ligh
 
 # [📅 Logboek]()
 
-## [Week 1]()
+## [Week 1](https://github.com/JarnoVoogd/frontEndApplications/wiki/Week1)
 
-## [Week 2]()
+## [Week 2](https://github.com/JarnoVoogd/frontEndApplications/wiki/Week2)
 
