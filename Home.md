@@ -1,4 +1,4 @@
-In deze wiki houd ik dagelijks (althans, dat was de bedoeling) bij wat ik gedaan heb en wat ik nog moet doen.
+In this wiki I daily/weekly track my progress.
 
 
 
